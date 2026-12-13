@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://lunar-saddlebrown-squirrel-73.hostingersite.com/sitemap.xml
